@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Арча.Налоговый радар — сервис контроля налоговых рисков</title>
+  <meta name="description" content="Арча.Налоговый радар — онлайн-сервис, который следит за сроками отчётности, изменениями законодательства и сигналами ФНС и предупреждает заранее.">
+  <meta name="theme-color" content="#0A1628">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<body>
+
+<!-- ================= ШАПКА ================= -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a class="logo" href="#top" aria-label="Арча.Налоговый радар — на главную">
+      <img class="logo__mark" src="assets/logo-mark.svg" width="42" height="42" alt="">
+      <span class="logo__text">
+        <b>Арча</b><span>Налоговый радар</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Основная навигация">
+      <a class="nav__link" href="#how">Как работает</a>
+      <a class="nav__link" href="#features">Возможности</a>
+      <a class="nav__link" href="#pricing">Тарифы</a>
+      <a class="nav__link" href="#order">Заявка</a>
+      <a class="btn btn--primary nav__cta" href="#order">Подключить радар</a>
+    </nav>
+
+    <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+      <img class="burger__icon icon" src="assets/icons/menu-ink.svg" width="24" height="24" alt="">
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= 1. Налоговые риски ================= -->
+  <section class="hero">
+    <div class="hero__glow hero__glow--1" aria-hidden="true"></div>
+    <div class="hero__glow hero__glow--2" aria-hidden="true"></div>
+
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <span class="badge" data-reveal>
+          <img class="icon" src="assets/icons/spark-0C8A6B.svg" width="16" height="16" alt="">
+          Новинка 2026 · для клиентов Арча-сервис
+        </span>
+
+        <h1 class="hero__title" data-reveal data-reveal-delay="80">
+          Налоговые риски<br>
+          <span class="grad">видно до проверки</span>
+        </h1>
+
+        <p class="hero__lead" data-reveal data-reveal-delay="160">
+          «Арча.Налоговый радар» круглосуточно следит за сроками отчётности,
+          изменениями законодательства и сигналами ФНС — и предупреждает вас
+          раньше, чем придёт требование.
+        </p>
+
+        <div class="hero__actions" data-reveal data-reveal-delay="240">
+          <a class="btn btn--primary btn--lg" href="#order">
+            Подключить радар
+            <img class="icon" src="assets/icons/arrow-04231B.svg" width="18" height="18" alt="">
+          </a>
+          <a class="btn btn--ghost btn--lg" href="#how">Как это работает</a>
+        </div>
+
+        <p class="hero__note" data-reveal data-reveal-delay="300">
+          <img class="icon" src="assets/icons/check-0EA77F-2.4.svg" width="16" height="16" alt="">
+          14 дней бесплатно · без банковской карты · запуск за 2 минуты
+        </p>
+
+        <dl class="hero__stats" data-reveal data-reveal-delay="360">
+          <div class="stat">
+            <dt class="stat__value" data-count="11200" data-suffix="+">0</dt>
+            <dd class="stat__label">клиентов доверяют Арче</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat__value" data-count="99.9" data-suffix="%" data-decimals="1">0</dt>
+            <dd class="stat__label">отчётов сдано в срок</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat__value" data-count="24" data-suffix="/7">0</dt>
+            <dd class="stat__label">мониторинг данных</dd>
+          </div>
+        </dl>
+      </div>
+
+      <!-- Векторная иллюстрация радара -->
+      <div class="hero__visual" data-reveal data-reveal-delay="200">
+        <div class="radar" aria-hidden="true">
+          <img class="radar__rings" src="assets/radar-rings.svg" width="480" height="480" alt="">
+
+          <div class="radar__sweep"></div>
+
+          <span class="radar__dot radar__dot--1"></span>
+          <span class="radar__dot radar__dot--2"></span>
+          <span class="radar__dot radar__dot--3"></span>
+          <span class="radar__dot radar__dot--4"></span>
+
+          <div class="radar__core">
+            <img class="icon" src="assets/icons/shield-06382D.svg" width="34" height="34" alt="">
+          </div>
+
+          <article class="float-card float-card--deadline">
+            <span class="float-card__icon float-card__icon--amber">
+              <img class="icon" src="assets/icons/clock-FFB020.svg" width="18" height="18" alt="">
+            </span>
+            <div>
+              <p class="float-card__title">УСН за 9 месяцев</p>
+              <p class="float-card__meta">сдать до 25 ноября · 6 дней</p>
+            </div>
+          </article>
+
+          <article class="float-card float-card--risk">
+            <span class="float-card__icon float-card__icon--mint">
+              <img class="icon" src="assets/icons/chart-12C79A.svg" width="18" height="18" alt="">
+            </span>
+            <div>
+              <p class="float-card__title">Риск снижен</p>
+              <p class="float-card__meta">НДС · 34 → 12 баллов</p>
+            </div>
+          </article>
+
+          <article class="float-card float-card--news">
+            <span class="float-card__icon float-card__icon--violet">
+              <img class="icon" src="assets/icons/law-A99BFF.svg" width="18" height="18" alt="">
+            </span>
+            <div>
+              <p class="float-card__title">Новое в НК РФ</p>
+              <p class="float-card__meta">изменения с 1 января</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="marquee" aria-label="Отрасли, с которыми работает сервис">
+        <div class="marquee__track">
+          <span>Торговля</span><span>·</span><span>Общепит</span><span>·</span>
+          <span>Строительство</span><span>·</span><span>Логистика</span><span>·</span>
+          <span>Производство</span><span>·</span><span>Услуги</span><span>·</span>
+          <span>ИТ</span><span>·</span><span>Образование</span><span>·</span>
+          <span>Торговля</span><span>·</span><span>Общепит</span><span>·</span>
+          <span>Строительство</span><span>·</span><span>Логистика</span><span>·</span>
+          <span>Производство</span><span>·</span><span>Услуги</span><span>·</span>
+          <span>ИТ</span><span>·</span><span>Образование</span><span>·</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 2. КАК ЭТО РАБОТАЕТ ================= -->
+  <section class="section" id="how">
+    <div class="container">
+      <header class="section__head">
+        <span class="eyebrow" data-reveal>Как это работает</span>
+        <h2 class="section__title" data-reveal data-reveal-delay="60">
+          Четыре шага — и радар <span class="grad">на вашей стороне</span>
+        </h2>
+        <p class="section__lead" data-reveal data-reveal-delay="120">
+          Ничего не нужно устанавливать: сервис работает в браузере и подключается
+          к вашим учётным системам за пару минут.
+        </p>
+      </header>
+
+      <ol class="steps">
+        <li class="step" data-reveal>
+          <span class="step__num">01</span>
+          <div class="step__icon"><img class="icon" src="assets/icons/doc-0EA77F.svg" width="26" height="26" alt=""></div>
+          <h3 class="step__title">Подключаете компанию</h3>
+          <p class="step__text">Вход через СБИС или 1С, либо ручное заполнение карточки организации.</p>
+        </li>
+        <li class="step" data-reveal data-reveal-delay="90">
+          <span class="step__num">02</span>
+          <div class="step__icon"><img class="icon" src="assets/icons/search-0EA77F.svg" width="26" height="26" alt=""></div>
+          <h3 class="step__title">Радар собирает данные</h3>
+          <p class="step__text">Сверяет календарь отчётности, личный кабинет ФНС и данные ЕГРЮЛ.</p>
+        </li>
+        <li class="step" data-reveal data-reveal-delay="180">
+          <span class="step__num">03</span>
+          <div class="step__icon"><img class="icon" src="assets/icons/bell-0EA77F.svg" width="26" height="26" alt=""></div>
+          <h3 class="step__title">Получаете сигналы</h3>
+          <p class="step__text">Уведомления в Telegram, на почту и в личный кабинет — заранее.</p>
+        </li>
+        <li class="step" data-reveal data-reveal-delay="270">
+          <span class="step__num">04</span>
+          <div class="step__icon"><img class="icon" src="assets/icons/shield-0EA77F.svg" width="26" height="26" alt=""></div>
+          <h3 class="step__title">Действуете заранее</h3>
+          <p class="step__text">Готовые подсказки, шаблоны ответов и расчёт последствий риска.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= 3. ВОЗМОЖНОСТИ ================= -->
+  <section class="section section--tint" id="features">
+    <div class="container">
+      <header class="section__head">
+        <span class="eyebrow" data-reveal>Возможности</span>
+        <h2 class="section__title" data-reveal data-reveal-delay="60">
+          Всё, что раньше держали <span class="grad">в голове и в таблицах</span>
+        </h2>
+      </header>
+
+      <div class="cards">
+        <article class="card" data-reveal>
+          <div class="card__icon"><img class="icon" src="assets/icons/clock-white.svg" width="24" height="24" alt=""></div>
+          <h3 class="card__title">Календарь отчётности</h3>
+          <p class="card__text">Автоматически формируется под вашу систему налогообложения и штат. Ни один срок не потеряется.</p>
+        </article>
+
+        <article class="card" data-reveal data-reveal-delay="70">
+          <div class="card__icon"><img class="icon" src="assets/icons/law-white.svg" width="24" height="24" alt=""></div>
+          <h3 class="card__title">Радар изменений</h3>
+          <p class="card__text">Отслеживаем поправки, письма и разъяснения — и показываем, что именно изменится для вас.</p>
+        </article>
+
+        <article class="card" data-reveal data-reveal-delay="140">
+          <div class="card__icon"><img class="icon" src="assets/icons/search-white.svg" width="24" height="24" alt=""></div>
+          <h3 class="card__title">Проверка контрагентов</h3>
+          <p class="card__text">ЕГРЮЛ, арбитраж, блокировки и связи директора — отчёт за 30 секунд перед сделкой.</p>
+        </article>
+
+        <article class="card" data-reveal data-reveal-delay="210">
+          <div class="card__icon"><img class="icon" src="assets/icons/shield-white.svg" width="24" height="24" alt=""></div>
+          <h3 class="card__title">Риск-скоринг</h3>
+          <p class="card__text">Оценка по 40+ критериям ФНС: от налоговой нагрузки до доли вычетов по НДС.</p>
+        </article>
+
+        <article class="card" data-reveal data-reveal-delay="280">
+          <div class="card__icon"><img class="icon" src="assets/icons/doc-white.svg" width="24" height="24" alt=""></div>
+          <h3 class="card__title">Готовые ответы</h3>
+          <p class="card__text">Шаблоны пояснений на требования и вызовы в комиссию — с подстановкой ваших данных.</p>
+        </article>
+
+        <article class="card" data-reveal data-reveal-delay="350">
+          <div class="card__icon"><img class="icon" src="assets/icons/report-white.svg" width="24" height="24" alt=""></div>
+          <h3 class="card__title">Отчёт для директора</h3>
+          <p class="card__text">Одна страница понятным языком: статус, риски, сроки и что нужно решить на этой неделе.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 4. ТАРИФЫ ================= -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <header class="section__head">
+        <span class="eyebrow" data-reveal>Тарифы</span>
+        <h2 class="section__title" data-reveal data-reveal-delay="60">
+          Понятная цена <span class="grad">без сюрпризов</span>
+        </h2>
+        <p class="section__lead" data-reveal data-reveal-delay="120">
+          Платите за компании, а не за каждое уведомление. Первые 14 дней — бесплатно.
+        </p>
+
+        <div class="switch" data-reveal data-reveal-delay="160" role="group" aria-label="Период оплаты">
+          <button class="switch__btn is-active" type="button" data-period="month" aria-pressed="true">Месяц</button>
+          <button class="switch__btn" type="button" data-period="year" aria-pressed="false">
+            Год <span class="switch__save">−20%</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="plans">
+        <article class="plan" data-reveal>
+          <h3 class="plan__name">Старт</h3>
+          <p class="plan__desc">Для ИП и небольших компаний на упрощёнке</p>
+          <p class="plan__price">
+            <span class="plan__value" data-month="1490" data-year="1192">1 490</span>
+            <span class="plan__cur">₽ / мес</span>
+          </p>
+          <ul class="plan__list">
+            <li><img class="icon" src="assets/icons/check-0EA77F-2.6.svg" width="16" height="16" alt=""> 1 компания</li>
+            <li><img class="icon" src="assets/icons/check-0EA77F-2.6.svg" width="16" height="16" alt=""> Календарь отчётности</li>
+            <li><img class="icon" src="assets/icons/check-0EA77F-2.6.svg" width="16" height="16" alt=""> E-mail-уведомления</li>
+            <li><img class="icon" src="assets/icons/check-0EA77F-2.6.svg" width="16" height="16" alt=""> 5 проверок контрагентов</li>
+          </ul>
+          <a class="btn btn--outline plan__btn" href="#order" data-plan="Старт">Выбрать «Старт»</a>
+        </article>
+
+        <article class="plan plan--featured" data-reveal data-reveal-delay="90">
+          <span class="plan__flag">Выбирают чаще всего</span>
+          <h3 class="plan__name">Бизнес</h3>
+          <p class="plan__desc">Для растущих компаний и небольших групп</p>
+          <p class="plan__price">
+            <span class="plan__value" data-month="3900" data-year="3120">3 900</span>
+            <span class="plan__cur">₽ / мес</span>
+          </p>
+          <ul class="plan__list">
+            <li><img class="icon" src="assets/icons/check-0EA77F-2.6.svg" width="16" height="16" alt=""> До 5 компаний</li>
+            <li><img class="icon" src="assets/icons/check-0EA77F-2.6.svg" width="16" height="16" alt=""> Радар изменений законодательства</li>
+            <li><img class="icon" src="assets/icons/check-0EA77F-2.6.svg" width="16" height="16" alt=""> Риск-скоринг и Telegram-бот</li>
+            <li><img class="icon" src="assets/icons/check-0EA77F-2.6.svg" width="16" height="16" alt=""> 50 проверок контрагентов</li>
+            <li><img class="icon" src="assets/icons/check-0EA77F-2.6.svg" width="16" height="16" alt=""> Поддержка в чате</li>
+          </ul>
+          <a class="btn btn--primary plan__btn" href="#order" data-plan="Бизнес">Выбрать «Бизнес»</a>
+        </article>
+
+        <article class="plan" data-reveal data-reveal-delay="180">
+          <h3 class="plan__name">Корпорация</h3>
+          <p class="plan__desc">Для холдингов и бухгалтерских фирм</p>
+          <p class="plan__price">
+            <span class="plan__value" data-month="9900" data-year="7920">9 900</span>
+            <span class="plan__cur">₽ / мес</span>
+          </p>
+          <ul class="plan__list">
+            <li><img class="icon" src="assets/icons/check-0EA77F-2.6.svg" width="16" height="16" alt=""> Без ограничения по компаниям</li>
+            <li><img class="icon" src="assets/icons/check-0EA77F-2.6.svg" width="16" height="16" alt=""> API и интеграция с 1С</li>
+            <li><img class="icon" src="assets/icons/check-0EA77F-2.6.svg" width="16" height="16" alt=""> Личный менеджер</li>
+            <li><img class="icon" src="assets/icons/check-0EA77F-2.6.svg" width="16" height="16" alt=""> SLA — ответ за 4 часа</li>
+          </ul>
+          <a class="btn btn--outline plan__btn" href="#order" data-plan="Корпорация">Выбрать «Корпорация»</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 5. ЗАЯВКА ================= -->
+  <section class="section section--dark" id="order">
+    <div class="container order">
+      <div class="order__info">
+        <span class="eyebrow eyebrow--light" data-reveal>Заявка</span>
+        <h2 class="section__title section__title--light" data-reveal data-reveal-delay="60">
+          Подключите радар<br>и спите спокойно
+        </h2>
+        <p class="order__lead" data-reveal data-reveal-delay="120">
+          Оставьте заявку — специалист «Арча-сервис» свяжется в течение рабочего дня,
+          поможет выбрать тариф и настроит мониторинг под вашу систему налогообложения.
+        </p>
+
+        <ul class="order__contacts" data-reveal data-reveal-delay="180">
+          <li>
+            <img class="icon" src="assets/icons/phone-12C79A.svg" width="20" height="20" alt="">
+            <a href="tel:88002012267">8 800 201-22-67</a>
+          </li>
+          <li>
+            <img class="icon" src="assets/icons/mail-12C79A.svg" width="20" height="20" alt="">
+            <a href="mailto:market@archa-sv.ru">market@archa-sv.ru</a>
+          </li>
+          <li>
+            <img class="icon" src="assets/icons/pin-12C79A.svg" width="20" height="20" alt="">
+            <span>Екатеринбург, ул. Пушкина, 5, офис 57</span>
+          </li>
+        </ul>
+
+        <div class="order__art" aria-hidden="true">
+          <img class="order__svg" src="assets/order-art.svg" width="320" height="200" alt="">
+        </div>
+      </div>
+
+      <form class="form" id="orderForm" novalidate data-reveal data-reveal-delay="120">
+        <h3 class="form__title">Заявка на подключение</h3>
+
+        <div class="field">
+          <label class="field__label" for="name">Как к вам обращаться</label>
+          <input class="field__input" id="name" name="name" type="text" placeholder="Иван Петров" autocomplete="name" required>
+          <span class="field__error" data-error-for="name"></span>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="company">Компания</label>
+          <input class="field__input" id="company" name="company" type="text" placeholder="ООО «Уралторг»" autocomplete="organization" required>
+          <span class="field__error" data-error-for="company"></span>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label class="field__label" for="phone">Телефон</label>
+            <input class="field__input" id="phone" name="phone" type="tel" placeholder="+7 (999) 123-45-67" autocomplete="tel" required>
+            <span class="field__error" data-error-for="phone"></span>
+          </div>
+          <div class="field">
+            <label class="field__label" for="email">E-mail</label>
+            <input class="field__input" id="email" name="email" type="email" placeholder="mail@company.ru" autocomplete="email" required>
+            <span class="field__error" data-error-for="email"></span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="plan">Тариф</label>
+          <select class="field__input field__select" id="plan" name="plan">
+            <option value="Старт">Старт — 1 490 ₽ / мес</option>
+            <option value="Бизнес" selected>Бизнес — 3 900 ₽ / мес</option>
+            <option value="Корпорация">Корпорация — 9 900 ₽ / мес</option>
+            <option value="Не определился">Пока не определился</option>
+          </select>
+        </div>
+
+        <label class="check">
+          <input class="check__input" id="agree" name="agree" type="checkbox" required>
+          <span class="check__box" aria-hidden="true">
+            <img class="icon" src="assets/icons/check-04231B-3.svg" width="14" height="14" alt="">
+          </span>
+          <span class="check__text">
+            Согласен с <a href="#" class="link">политикой обработки персональных данных</a>
+          </span>
+        </label>
+        <span class="field__error" data-error-for="agree"></span>
+
+        <button class="btn btn--primary btn--block" type="submit">
+          Отправить заявку
+          <img class="icon" src="assets/icons/arrow-04231B.svg" width="18" height="18" alt="">
+        </button>
+
+        <p class="form__hint">Нажимая кнопку, вы соглашаетесь получить звонок от специалиста «Арча-сервис».</p>
+
+        <div class="form__success" id="formSuccess" role="status" aria-live="polite" hidden>
+          <img class="form__success-icon" src="assets/form-success.svg" width="48" height="48" alt="">
+          <p class="form__success-title">Заявка отправлена!</p>
+          <p class="form__success-text">Спасибо, <span data-success-name>друг</span>. Мы свяжемся с вами в течение рабочего дня.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- ================= ФУТЕР ================= -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a class="logo logo--footer" href="#top" aria-label="Арча.Налоговый радар">
+        <img class="logo__mark" src="assets/logo-mark-footer.svg" width="42" height="42" alt="">
+        <span class="logo__text"><b>Арча</b><span>Налоговый радар</span></span>
+      </a>
+      <p class="footer__about">
+        Сервис контроля налоговых рисков и сроков отчётности.
+        Разработан командой ООО «Арча-сервис», Екатеринбург.
+      </p>
+    </div>
+
+    <nav class="footer__col" aria-label="Разделы">
+      <h4 class="footer__title">Сервис</h4>
+      <a href="#how">Как работает</a>
+      <a href="#features">Возможности</a>
+      <a href="#pricing">Тарифы</a>
+      <a href="#order">Оставить заявку</a>
+    </nav>
+
+    <div class="footer__col">
+      <h4 class="footer__title">Контакты</h4>
+      <a href="tel:88002012267">8 800 201-22-67</a>
+      <a href="tel:+73432981868">8 (343) 298-18-68</a>
+      <a href="mailto:market@archa-sv.ru">market@archa-sv.ru</a>
+      <p class="footer__addr">Екатеринбург, ул. Пушкина, 5, эт. 3, оф. 57</p>
+    </div>
+  </div>
+
+  <div class="container footer__bottom">
+    <p>© <span id="year">2026</span> ООО «Арча-сервис» · ИНН 6673172124</p>
+    <p>Учебный проект · производственная практика ПМ.08</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Наверх">
+  <img class="icon" src="assets/icons/arrow-white-2.svg" width="20" height="20" alt="">
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js?v=2"></script>
+</body>
+</html>
