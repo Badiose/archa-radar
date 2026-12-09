@@ -1057,23 +1057,3 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .toast { left: 18px; right: 18px; transform: translateY(20px); text-align: center; }
   .toast.is-visible { transform: none; }
 }
-
-/* ---------- 14. Уважение к настройкам пользователя ---------- */
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *,
-  *::before,
-  *::after {
-    animation-duration: .001ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: .001ms !important;
-  }
-  [data-reveal] { opacity: 1; transform: none; }
-}
-
-/* ---------- 15. Печать ---------- */
-@media print {
-  .header, .to-top, .toast, .hero__glow, .marquee { display: none !important; }
-  body { background: #fff; }
-  .section { padding: 24px 0; }
-}
